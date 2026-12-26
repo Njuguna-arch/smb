@@ -2,6 +2,7 @@ import express from "express";
 import {
   getUsers,
   createUser,
+  updateUser,
   deleteUser,
   getAnnouncements,
   createAnnouncement,
@@ -23,6 +24,7 @@ router.get("/years", getYears);
 
 router.get("/users", getUsers);
 router.post("/users", createUser);
+router.put("/users/:id", updateUser);
 router.delete("/users/:id", deleteUser);
 
 router.get("/announcements", getAnnouncements);
