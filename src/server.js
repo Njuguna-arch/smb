@@ -22,6 +22,7 @@ import announcementRoutes from "./routes/announcementRoutes.js";
 import superAdminRoutes from "./routes/superAdminRoutes.js";
 import messageRoutes from "./routes/messageRoutes.js";
 import attendanceRoutes from "./routes/attendanceRoutes.js";
+import feeRoutes from "./routes/feeRoutes.js";
 
 dotenv.config();
 connectDB();
@@ -91,6 +92,7 @@ app.use("/api/students", studentRoutes);
 app.use("/api/debug", debugRoutes);
 app.use("/api/superadmin", superAdminRoutes);
 app.use("/api/attendance", attendanceRoutes);
+app.use("/api/fees", feeRoutes);
 
 // Error handler
 app.use((err, req, res, next) => {
